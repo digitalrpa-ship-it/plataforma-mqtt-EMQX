@@ -42,6 +42,7 @@ Cloud (Gateway V2.4.0-EMQX, versão de bancada de dezembro de 2026).
 | 06 | [Segurança](docs/06-seguranca.md) | Checklist de boas práticas |
 | 07 | [Solução de problemas](docs/07-solucao-de-problemas.md) | Erros comuns e como resolver |
 | 08 | [Como orientar o Claude](docs/08-como-orientar-o-claude.md) | Modelo de pedido para adicionar EMQX em projetos futuros |
+| 09 | [Exemplo: boias e bomba](docs/09-exemplo-boias-e-bomba.md) | Nível por 5 boias com debounce e acionamento local da bomba com proteções (HidroFlow 1.4.0) |
 
 Versão em PDF: [`pdf/Guia-EMQX-Cloud-ESP32.pdf`](pdf/Guia-EMQX-Cloud-ESP32.pdf)
 
