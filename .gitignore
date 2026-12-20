@@ -1,0 +1,21 @@
+# ---- Segredos: NUNCA versionar ----
+credenciais.h
+secrets.h
+*.env
+.env*
+*.key
+*.pem
+!certificados/*.crt
+
+# ---- Arduino / PlatformIO ----
+build/
+.pio/
+.vscode/
+*.bin
+*.elf
+*.map
+
+# ---- Sistema ----
+.DS_Store
+Thumbs.db
+desktop.ini

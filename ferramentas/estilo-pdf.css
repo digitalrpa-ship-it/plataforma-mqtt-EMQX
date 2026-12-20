@@ -1,0 +1,19 @@
+@page { size: A4; margin: 18mm 16mm 18mm 16mm; }
+body { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 10.5pt; line-height: 1.45; color: #1d2433; }
+h1 { color: #0b5d7a; border-bottom: 2px solid #0b5d7a; padding-bottom: 4px; page-break-before: always; font-size: 20pt; }
+h1:first-of-type { page-break-before: avoid; }
+h2 { color: #0b5d7a; font-size: 14pt; margin-top: 1.4em; }
+h3 { font-size: 12pt; }
+code { font-family: "DejaVu Sans Mono", monospace; font-size: 9pt; background: #f1f4f8; padding: 1px 3px; border-radius: 3px; }
+pre { background: #f1f4f8; border-left: 3px solid #0b5d7a; padding: 8px 10px; font-size: 8.5pt; white-space: pre-wrap; page-break-inside: avoid; }
+pre code { background: none; padding: 0; }
+table { border-collapse: collapse; width: 100%; margin: 0.8em 0; font-size: 9.5pt; page-break-inside: avoid; }
+th, td { border: 1px solid #c9d2dc; padding: 4px 6px; vertical-align: top; text-align: left; }
+th { background: #e3eef4; }
+blockquote { border-left: 4px solid #e0a100; background: #fff8e5; margin: 0.8em 0; padding: 6px 12px; }
+a { color: #0b5d7a; text-decoration: none; }
+.capa { text-align: center; padding-top: 70mm; page-break-after: always; }
+.capa h1 { border: none; font-size: 28pt; page-break-before: avoid; }
+.capa p { font-size: 12pt; color: #555; }
+nav#TOC { page-break-after: always; }
+nav#TOC ul { list-style: none; padding-left: 1em; }
